@@ -1,6 +1,6 @@
-# Chinese Time
+# 華曆／Chinese Time／Lunar Time
 
-![app_store](https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/e9dca2bd-b775-494f-b147-e3c7bd65a531)
+<a href="https://apps.apple.com/us/app/lunar-time/id1587810157?itsct=apps_box_badge&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 120px; height: 40px;"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1682553600" alt="Download on the App Store" style="border-radius: 13px; width: 120; height: 40px;"></a>
 
 ## Backgrounds
 
@@ -51,4 +51,4 @@ Themes you create are synced through your iCLoud account, so you can easily use 
 
 ## License
 
-[GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
+This app is open source and licensed under the [GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
