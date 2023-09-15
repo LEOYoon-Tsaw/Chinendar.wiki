@@ -21,13 +21,14 @@ Besides calendar, the positions of the 5 major solar planets plus the Moon on el
 2. Ecliptic positions of Mercury, Venus, Mars, Jupiter, Saturn and Moon
 3. Exact moments of New Moon, Full Moon, and 24 Solar Terms
 4. Sunrise, set, astronomical noon and midnight, as well as moonrise, set, and at meridian time
+5. Several lunar date holidays can be displayed either in status bar or one-line widget: 1.1, 1.15, 3.3, 5.5, 7.7, 7.15, 9.9, 8.15, 11.15, 12.30
 
 ## Screenshots
 
 <p align="middle">
-<img height="300" alt="Mac" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/83dfe1ba-e16c-4eaa-8639-785a3a93166d">
-<img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/b16d5e92-9aa6-47e5-b14f-2a49623ebd75">
-<img height="300" alt="Watch" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/51dcbe54-7a28-4bca-a453-c354099606a7">
+<img height="300" alt="Mac" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/c15d5a36-550a-4688-a4da-870df479b0b0">
+<img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/81fea3c3-9c0c-4537-a250-1c7e69acc590">
+<img height="300" alt="Watch" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/123731a6-9dc2-41f8-b666-442c30e66b08">
 </p>
 
 The circles from outermost to innermost are Year, Month, Day, Hour. Each will progress as time goes by. On the year ring, 24 Solar Terms and all New Moons and Full Moons are indicated by ticks. If any of these celestial event fall in a given month/day/hour, they are marked by a semi-sphese on the inner circles as well. At the center is the text description of the date and time.
@@ -38,12 +39,13 @@ Many UI elements are configurable, like the color of the rings and marks, along 
 Location and timezone are **not** stored anywhere, while other configurations like the colors will be stored so that they can be used upon next launch.
 
 ### Widgets
-
 <p align="middle">
-<img height="300" alt="widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/d16bbdfa-2577-452f-9886-156fbcd7d9ac">
+<img height="300" alt="Mac Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/3452636c-6200-4c8f-9225-6750f2f564a9">
+<img height="300" alt="iPhone Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/edd3de3d-1eb4-468e-a7e1-9c9e56c46adf">
+<img height="300" alt="Watch Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/6c7bfa5b-d71b-400c-ac03-9ed3e7f00db1">
 </p>
 
-Widgets are supported on all platforms. On mac and iOS devices, widgets are similar to the main App UI, so you can glance all information anywhere you choose. On watch, widgets procide count downs for moon phase and solar terms, as well as intraday events like sunrise if location service is enabled.
+Widgets are supported on all platforms. On mac and iOS devices, widgets are similar to the main App UI, so you can glance all information anywhere you choose. On watch and iOS lock screens, widgets provide count downs for moon phase and solar terms, as well as intraday events like sunrise if location service is enabled.
 
 ## Cross-Device Sync
 
