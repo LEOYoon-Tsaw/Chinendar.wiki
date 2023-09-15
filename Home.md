@@ -27,7 +27,7 @@ Besides calendar, the positions of the 5 major solar planets plus the Moon on el
 
 <p align="middle">
 <img height="300" alt="Mac" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/c15d5a36-550a-4688-a4da-870df479b0b0">
-<img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/81fea3c3-9c0c-4537-a250-1c7e69acc590">
+<img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/c0823ef4-eb33-437d-80b2-ca25cac63a9b">
 <img height="300" alt="Watch" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/123731a6-9dc2-41f8-b666-442c30e66b08">
 </p>
 
@@ -41,7 +41,7 @@ Location and timezone are **not** stored anywhere, while other configurations li
 ### Widgets
 <p align="middle">
 <img height="300" alt="Mac Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/3452636c-6200-4c8f-9225-6750f2f564a9">
-<img height="300" alt="iPhone Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/edd3de3d-1eb4-468e-a7e1-9c9e56c46adf">
+<img height="300" alt="iPhone Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/9a51f212-2aef-49f0-8b35-bf9654cd0dd5">
 <img height="300" alt="Watch Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/6c7bfa5b-d71b-400c-ac03-9ed3e7f00db1">
 </p>
 
