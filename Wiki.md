@@ -21,7 +21,7 @@ Besides calendar, the positions of the 5 major solar planets plus the Moon on el
 2. Ecliptic positions of Mercury, Venus, Mars, Jupiter, Saturn and Moon
 3. Exact moments of New Moon, Full Moon, and 24 Solar Terms
 4. Sunrise, set, astronomical noon and midnight, as well as moonrise, set, and at meridian time
-5. Several lunar date holidays can be displayed either in status bar or one-line widget: 1.1, 1.15, 3.3, 5.5, 7.7, 7.15, 9.9, 8.15, 11.15, 12.30
+5. Several lunar date holidays can be displayed either in status bar or one-line widget: 1.1, 1.15, 3.3, 5.5, 7.7, 7.15, 9.9, 8.15, 10.15, 12.30
 
 ## Screenshots
 
