@@ -1,4 +1,4 @@
-# 華曆／Chinese Time／Lunar Time
+# 華曆／華暦／화력／Chinendar
 
 <a href="https://apps.apple.com/us/app/lunar-time/id1587810157?itsct=apps_box_badge&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 120px; height: 40px;"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1682553600" alt="Download on the App Store" style="border-radius: 13px; width: 120; height: 40px;"></a>
 
@@ -21,11 +21,14 @@ Besides calendar, the positions of the 5 major solar planets plus the Moon on el
 2. Ecliptic positions of Mercury, Venus, Mars, Jupiter, Saturn and Moon
 3. Exact moments of New Moon, Full Moon, and 24 Solar Terms
 4. Sunrise, set, astronomical noon and midnight, as well as moonrise, set, and at meridian time
-5. Several lunar date holidays can be displayed either in status bar or one-line widget: 1.1, 1.15, 3.3, 5.5, 7.7, 7.15, 9.9, 8.15, 10.15, 12.30
+5. Several lunar date holidays can be displayed either in status bar or one-line widget: 1.1, 1.15, 2.2, 3.3, 5.5, 7.7, 7.15, 9.9, 8.15, 10.15, 12.8, 12.30
 
-## Screenshots
+## Supported Platforms
+
+Chinendar can run on macOS, iOS, iPadOS, watchOS and visionOS
 
 <p align="middle">
+<img height="300" alt="Vision" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/265ee9fd-74d4-4aa8-988f-66e420732591">
 <img height="300" alt="Mac" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/c15d5a36-550a-4688-a4da-870df479b0b0">
 <img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/c0823ef4-eb33-437d-80b2-ca25cac63a9b">
 <img height="300" alt="Watch" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/123731a6-9dc2-41f8-b666-442c30e66b08">
@@ -45,11 +48,11 @@ Location and timezone are **not** stored anywhere, while other configurations li
 <img height="300" alt="Watch Widgets" src="https://github.com/LEOYoon-Tsaw/ChineseTime/assets/4469383/6c7bfa5b-d71b-400c-ac03-9ed3e7f00db1">
 </p>
 
-Widgets are supported on all platforms. On mac and iOS devices, widgets are similar to the main App UI, so you can glance all information anywhere you choose. On watch and iOS lock screens, widgets provide count downs for moon phase and solar terms, as well as intraday events like sunrise if location service is enabled.
+Widgets are supported on all eligible platforms. On mac and iOS devices, widgets are similar to the main App UI, so you can glance all information anywhere you choose. On watch and iOS lock screens, widgets provide count downs for moon phase and solar terms, as well as intraday events like sunrise if location service is enabled.
 
 ## Cross-Device Sync
 
-Themes you create are synced through your iCLoud account, so you can easily use your favorate theme everywhere. On mac, you can export themes to txt files, as well as import form files, a great way to share wonderful themes.
+Themes you create are synced through your iCloud account, so you can easily use your favorite theme everywhere. On mac, you can export themes to txt files, as well as import form files, a great way to share wonderful themes with other people.
 
 ## License
 
