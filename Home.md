@@ -28,9 +28,9 @@ Besides calendar, the positions of the 5 major solar planets plus the Moon on el
 Chinendar can run on macOS, iOS, iPadOS, watchOS and visionOS
 
 <p align="middle">
-<img height="300" alt="Mac" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/ec191c7c-634d-47c8-9f7f-218fccba3ccc">
-<img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/67eaeb29-8592-4985-bd70-40ff9e772994">
-<img height="300" alt="Watch" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/7192e74b-fa66-4f36-93cd-4375effd7b80">
+<img height="300" width="490" alt="Mac" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/9f9ada51-1fc1-4d3b-9608-8ceee7c44ed5">
+<img height="300" width="150" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/67eaeb29-8592-4985-bd70-40ff9e772994">
+<img height="300" width="123.5" alt="Watch" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/20fded82-f873-4acf-9932-98574ead5eca">
 </p>
 
 The circles from outermost to innermost are Year, Month, Day, Hour. Each will progress as time goes by. On the year ring, 24 Solar Terms and all New Moons and Full Moons are indicated by ticks. If any of these celestial event fall in a given month/day/hour, they are marked by a semi-sphese on the inner circles as well. At the center is the text description of the date and time.
@@ -42,9 +42,9 @@ Location and timezone are **not** stored anywhere, while other configurations li
 
 ### Widgets
 <p align="middle">
-<img height="300" alt="Mac Widgets" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/1461ad5d-f17f-4457-9956-2c1e52682dc2">
-<img height="300" alt="iPhone Widgets" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/c1d21762-83bc-457d-a9c8-e29f72ff3a14">
-<img height="300" alt="Watch Widgets" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/9fc0379a-c683-4af1-b18d-6dd7ba9db145">
+<img height="300" width="490" alt="Mac Widgets" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/1461ad5d-f17f-4457-9956-2c1e52682dc2">
+<img height="300" width="150" alt="iPhone Widgets" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/c1d21762-83bc-457d-a9c8-e29f72ff3a14">
+<img height="300" width="123.5" alt="Watch Widgets" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/9fc0379a-c683-4af1-b18d-6dd7ba9db145">
 </p>
 
 Widgets are supported on all eligible platforms. On mac and iOS devices, widgets are similar to the main App UI, so you can glance all information anywhere you choose. On watch and iOS lock screens, widgets provide count downs for moon phase and solar terms, as well as intraday events like sunrise if location service is enabled.
