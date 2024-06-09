@@ -30,7 +30,7 @@ Chinendar can run on macOS, iOS, iPadOS, watchOS and visionOS
 <p align="middle">
 <img height="300" width="490" alt="Mac" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/9f9ada51-1fc1-4d3b-9608-8ceee7c44ed5">
 <img height="300" width="150" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/67eaeb29-8592-4985-bd70-40ff9e772994">
-<img height="300" width="123.5" alt="Watch" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/20fded82-f873-4acf-9932-98574ead5eca">
+<img height="300" width="123.5" alt="Watch" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/87372c75-e901-46f3-8006-319240f86fd6">
 </p>
 
 The circles from outermost to innermost are Year, Month, Day, Hour. Each will progress as time goes by. On the year ring, 24 Solar Terms and all New Moons and Full Moons are indicated by ticks. If any of these celestial event fall in a given month/day/hour, they are marked by a semi-sphese on the inner circles as well. At the center is the text description of the date and time.
