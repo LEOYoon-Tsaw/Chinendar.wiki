@@ -1,7 +1,7 @@
 # 華曆／華暦／화력／Chinendar
 
-<a href="https://apps.apple.com/us/app/lunar-time/id1587810157?itsct=apps_box_badge&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 120px; height: 40px;"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1682553600" alt="Download on the App Store" style="border-radius: 13px; width: 120; height: 40px;"></a>
-
+<a href="https://apps.apple.com/us/app/chinendar-chinese-calendar/id1587810157?itscg=30200&itsct=apps_box_badge&mttnsubad=1587810157" style="display: inline-block;"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1682553600" alt="Download on the App Store" style="width: 245px; height: 82px; vertical-align: middle; object-fit: contain;" /></a>
+    
 ## Backgrounds
 
 Chinese calendar is a celestial calandar. The 2 most important rules are:
@@ -49,11 +49,26 @@ Location and timezone are **not** stored anywhere, while other configurations li
 
 Widgets are supported on all eligible platforms. On mac and iOS devices, widgets are similar to the main App UI, so you can glance all information anywhere you choose. On watch and iOS lock screens, widgets provide count downs for moon phase and solar terms, as well as intraday events like sunrise if location service is enabled.
 
-## Cross-Device Sync
+## Feature Highlights
+
+### Siri & Shortcuts
+There are both pre-built Siri command and also ability to customize workflow via Shortcuts.
+3 pre-built command are:
+1. Open Chinendar App: `Open Chinendar`
+2. Convert a date to Chinendar date: `Chinendar date`, `What date is it in Chinendar`
+3. Check the date & time of next event: `Chinendar next event`, `Chinendar next <Solar Term/Moon Phase/Sunrise or Sunset/Moonrise or Moonset>`
+
+All these can also be uses in customized shortcut, with the ability to add parameters to narrow down results.
+
+### Date Lookup
+
+In settings - Date, you can either select a Gregorian date and check the corresponding Chinese calendar date, or the reverse, specify a Chinese calendar date and check what Gregorian date it falls into.
+
+### Cross-Device Sync
 
 Themes you create are synced through your iCloud account, so you can easily use your favorite theme everywhere. You can also export themes to txt files, as well as import form files, a great way to share wonderful themes with other people.
 
-## Global Time
+### Global Time
 
 Chinendar allows you to view multiple local times at once, each of which you can choose the timezone, apparent or standard time, hour format location info etc. Any holiday in a local time will be displayed alongside the date and time as well. This feature is called "Time Wall", available to all devices including the watch.
 
