@@ -65,9 +65,13 @@ All these can also be uses in customized shortcut, with the ability to add param
 
 ### Date Lookup
 
+<img height="240" alt="Global Time Wall" src="https://github.com/user-attachments/assets/3e488546-c981-42ca-938d-fb86b24e6db8">
+
 In settings - Date, you can either select a Gregorian date and check the corresponding Chinese calendar date, or the reverse, specify a Chinese calendar date and check what Gregorian date it falls into.
 
 ### Cross-Device Sync
+
+<img height="300" alt="Global Time Wall" src="https://github.com/user-attachments/assets/588b4d27-130a-46fa-b7fc-d4dc70ed29d5">
 
 Themes you create are synced through your iCloud account, so you can easily use your favorite theme everywhere. You can also export themes to txt files, as well as import form files, a great way to share wonderful themes with other people.
 
