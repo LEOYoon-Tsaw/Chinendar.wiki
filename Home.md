@@ -53,6 +53,9 @@ Widgets are supported on all eligible platforms. On mac and iOS devices, widgets
 
 ### Siri & Shortcuts
 There are both pre-built Siri command and also ability to customize workflow via Shortcuts.
+
+<img height="160" alt="Siri Shortcuts" src="https://github.com/user-attachments/assets/12990990-3cbf-4840-93ec-1bed9e3fee9d">
+
 3 pre-built command are:
 1. Open Chinendar App: `Open Chinendar`
 2. Convert a date to Chinendar date: `Chinendar date`, `What date is it in Chinendar`
