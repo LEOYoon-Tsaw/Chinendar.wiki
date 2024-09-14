@@ -73,6 +73,8 @@ Themes you create are synced through your iCloud account, so you can easily use 
 
 ### Global Time
 
+<img height="240" alt="Global Time Wall" src="https://github.com/user-attachments/assets/47b1ba86-bc97-4e8a-bca8-d7ad6a19f853">
+
 Chinendar allows you to view multiple local times at once, each of which you can choose the timezone, apparent or standard time, hour format location info etc. Any holiday in a local time will be displayed alongside the date and time as well. This feature is called "Time Wall", available to all devices including the watch.
 
 ## License
