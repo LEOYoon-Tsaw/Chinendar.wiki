@@ -65,7 +65,7 @@ All these can also be uses in customized shortcut, with the ability to add param
 
 ### Date Lookup
 
-<img height="240" alt="Global Time Wall" src="https://github.com/user-attachments/assets/3e488546-c981-42ca-938d-fb86b24e6db8">
+<img height="270" alt="Global Time Wall" src="https://github.com/user-attachments/assets/df04d174-58cc-4304-9bab-60b3833616c6">
 
 In settings - Date, you can either select a Gregorian date and check the corresponding Chinese calendar date, or the reverse, specify a Chinese calendar date and check what Gregorian date it falls into.
 
