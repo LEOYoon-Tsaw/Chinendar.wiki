@@ -81,6 +81,12 @@ Themes you create are synced through your iCloud account, so you can easily use 
 
 Chinendar allows you to view multiple local times at once, each of which you can choose the timezone, apparent or standard time, hour format location info etc. Any holiday in a local time will be displayed alongside the date and time as well. This feature is called "Time Wall", available to all devices including the watch.
 
+### Reminders
+
+<img height="150" alt="Reminders" src="https://github.com/user-attachments/assets/04dc3b0b-043c-4765-b2cf-d5c2ce3b997f">
+
+You can add reminders by Chinendar date or Solar Term, so that when the time comes, you will get system notification for it. Reminders can either be set on the exact time or with advancement. And they can be organized in groups for easy management. To access this feature, go to settings then open Reminders.
+
 ## License
 
 This app is open source and licensed under the [GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
