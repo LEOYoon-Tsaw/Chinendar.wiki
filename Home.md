@@ -28,7 +28,7 @@ Besides calendar, the positions of the 5 major solar planets plus the Moon on el
 Chinendar can run on macOS, iOS, iPadOS, watchOS and visionOS
 
 <p align="middle">
-<img height="300" alt="Mac" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/9f9ada51-1fc1-4d3b-9608-8ceee7c44ed5">
+<img height="300" alt="Mac" src="https://github.com/user-attachments/assets/595fb3bc-23dd-44dc-aef3-6ef5637a82d8">
 <img height="300" alt="iPhone" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/67eaeb29-8592-4985-bd70-40ff9e772994">
 <img height="300" alt="Watch" src="https://github.com/LEOYoon-Tsaw/Chinendar/assets/4469383/87372c75-e901-46f3-8006-319240f86fd6">
 </p>
