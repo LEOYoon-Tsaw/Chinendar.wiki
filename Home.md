@@ -1,6 +1,8 @@
 # 華曆／華暦／화력／Chinendar
 
 <a href="https://apps.apple.com/us/app/chinendar-chinese-calendar/id1587810157?itscg=30200&itsct=apps_box_badge&mttnsubad=1587810157" style="display: inline-block;"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1682553600" alt="Download on the App Store" style="width: 245px; height: 82px; vertical-align: middle; object-fit: contain;" /></a>
+
+<img height="100%" alt="Banner-en" src="https://github.com/user-attachments/assets/be8e0bf2-0121-452c-a2a2-3c135796297e" />
     
 ## Backgrounds
 
